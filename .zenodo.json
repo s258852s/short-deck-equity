@@ -1,0 +1,11 @@
+{
+  "title": "Short Deck (6+) Hold'em Starting Hand Equity Dataset",
+  "upload_type": "dataset",
+  "description": "Preflop all-in equity of all 81 Short Deck (6+ Hold'em) starting hands against 1, 2, 3 and 5 random opponents (5,000,000 simulated deals per hand), 14 exactly enumerated head-to-head matchups, and exact 5-card and 7-card hand-category frequencies for a 36-card deck. Rules: flush beats full house, straight beats three of a kind, A-6-7-8-9 is the lowest straight. Interactive table: https://xpoker.com.tw/news/short-deck-equity/ . Calculator: https://xpoker.com.tw/short-deck-calculator/",
+  "creators": [{ "name": "純魚樂 (Chun Yu Le)" }],
+  "license": "cc-by-4.0",
+  "keywords": ["poker", "short deck", "6+ hold'em", "equity", "starting hands", "probability", "monte carlo"],
+  "related_identifiers": [
+    { "identifier": "https://xpoker.com.tw/news/short-deck-equity/", "relation": "isDocumentedBy", "resource_type": "publication-other" }
+  ]
+}

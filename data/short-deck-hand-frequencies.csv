@@ -1,0 +1,11 @@
+category,category_zh,five_card_combos,five_card_pct,seven_card_combos,seven_card_pct
+straight flush,同花順,24,0.0064,10560,0.1265
+four of a kind,四條,288,0.0764,44640,0.5348
+flush,同花,480,0.1273,175560,2.1031
+full house,葫蘆,1728,0.4584,633024,7.5832
+straight,順子,6120,1.6234,1169940,14.0152
+three of a kind,三條,16128,4.2781,607200,7.2739
+two pair,兩對,36288,9.6257,3157056,37.8196
+pair,一對,193536,51.3369,2316600,27.7514
+high card,高牌,122400,32.4675,233100,2.7924
+total,合計,376992,100.0000,8347680,100.0000
