@@ -1,5 +1,7 @@
 # Short Deck (6+) Hold'em Starting Hand Equity Dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25245080.svg)](https://doi.org/10.5281/zenodo.25245080)
+
 Preflop all-in equity of all **81 Short Deck (6+ Hold'em) starting hands** against 1, 2, 3 and 5 random opponents (2-, 3-, 4- and 6-handed), **14 exact head-to-head matchups**, and the exact **5-card and 7-card hand-category frequencies** of a 36-card deck.
 
 - 5,000,000 simulated deals per starting hand (405 million in total)
@@ -76,7 +78,7 @@ See the CSV files for every hand and matchup.
 ## Citation
 
 ```
-純魚樂 (Chun Yu Le). (2026). Short Deck (6+) Hold'em Starting Hand Equity Dataset (Version 1.0) [Data set]. https://github.com/s258852s/short-deck-equity
+純魚樂 (Chun Yu Le). (2026). Short Deck (6+) Hold'em Starting Hand Equity Dataset (Version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25245080
 ```
 
 A `CITATION.cff` file is included, so GitHub's "Cite this repository" button gives APA and BibTeX.
@@ -122,7 +124,7 @@ Found an error? Open an issue.
 ### 引用
 
 ```
-純魚樂（2026）。短牌（6+）起手牌勝率資料集（版本 1.0）。https://github.com/s258852s/short-deck-equity
+純魚樂（2026）。短牌（6+）起手牌勝率資料集（版本 1.0）。Zenodo。https://doi.org/10.5281/zenodo.25245080
 ```
 
 ### 授權
